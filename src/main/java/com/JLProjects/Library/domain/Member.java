@@ -30,7 +30,7 @@ public class Member {
     private LocalDate registered_at;
 
     @OneToMany(
-            mappedBy = "members",
+            mappedBy = "member",
             fetch = FetchType.LAZY,
             cascade = CascadeType.ALL,
             orphanRemoval = true

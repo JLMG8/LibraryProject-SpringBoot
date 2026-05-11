@@ -33,7 +33,7 @@ public class Loan {
     private Member member;
 
     @ManyToOne
-    @JoinColumn(name = "book_isbn")
+    @JoinColumn(name = "book_id")
     private Book book;
 
 }
