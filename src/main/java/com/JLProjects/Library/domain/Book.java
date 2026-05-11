@@ -17,6 +17,9 @@ import java.util.List;
 public class Book {
 
     @Id
+    @GeneratedValue(strategy= GenerationType.SEQUENCE, generator="author_id_seq")
+    private Long id;
+
     private String isbn;
 
     private String title;
